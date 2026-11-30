@@ -34,7 +34,7 @@ bianca:
 ![Scapy](https://img.shields.io/badge/Scapy-4c2a85?style=flat-square) ![DNS and DoH](https://img.shields.io/badge/DNS%20and%20DoH-4c2a85?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-4c2a85?style=flat-square&logo=fastapi&logoColor=white)
 
 **Web and databases**<br>
-![.NET](https://img.shields.io/badge/.NET-4c2a85?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-4c2a85?style=flat-square) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-4c2a85?style=flat-square) ![Django](https://img.shields.io/badge/Django-4c2a85?style=flat-square&logo=django&logoColor=white) ![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-4c2a85?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL%20Server-4c2a85?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-4c2a85?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-4c2a85?style=flat-square) ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-4c2a85?style=flat-square) ![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-4c2a85?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL%20Server-4c2a85?style=flat-square)
 
 **Tools**<br>
 ![Linux](https://img.shields.io/badge/Linux-4c2a85?style=flat-square&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-4c2a85?style=flat-square&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-4c2a85?style=flat-square&logo=cmake&logoColor=white)
