@@ -62,6 +62,7 @@ bianca:
 
 | When | Project | Event | Result |
 | :--- | :--- | :--- | :---: |
+| Dec 2026 | **Stderr** | Code Quest | ✦ |
 | Nov 2026 | **Velaris** | 12th CASSINI Hackathon | 🥈 2nd place |
 | Nov 2026 | **Bono** | SmartHack (RSystems) | ✦ |
 | May 2026 | **GreenCloud** | GitGood Hack (Microsoft) | 🥉 3rd place |
