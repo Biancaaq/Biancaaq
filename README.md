@@ -58,7 +58,7 @@ bianca:
 
 ## ✦ Hackathon log
 
-**5 hackathons · 3 podiums**
+**6 hackathons · 3 podiums**
 
 | When | Project | Event | Result |
 | :--- | :--- | :--- | :---: |
